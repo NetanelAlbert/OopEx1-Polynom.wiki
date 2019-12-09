@@ -1,6 +1,6 @@
 The class have 1 field:
 
-Polynom - shape list of monoms. (Monom class - https://github.com/NetanelAlbert/OopEx1-Polynom/wiki/Monom-class)
+Polynom - form: list of monoms. (Monom class - https://github.com/NetanelAlbert/OopEx1-Polynom/wiki/Monom-class)
 
 Full definition of Polynom - https://de.wikipedia.org/wiki/Polynom .
 
