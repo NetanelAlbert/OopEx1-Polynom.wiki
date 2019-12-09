@@ -1,6 +1,4 @@
-ComplexFunction CLASS:
-
-The class have 3 constructor:
+ComplexFunction class have 3 constructor:
 
 1.ComplexFunction(function f)
 
