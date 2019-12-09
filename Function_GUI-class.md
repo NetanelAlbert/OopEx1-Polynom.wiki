@@ -1,10 +1,12 @@
 Function_GUI class extends ArrayList.
 
+GUI - Graphical User Interface - Full definition of GUI - https://en.wikipedia.org/wiki/Graphical_user_interface.
+
 Function_GUI class have some functions:
 
-1.initFromFile - Init a new collection of functions from a file.
+1.initFromFile - Init a new collection of functions from a file (each function in a row use toString()).
  
-2.saveToFile 
+2.saveToFileB -  Save all the functions in the collection  to given file (each function in a row use initFromString).
 
 3.drawFunctions - gets (int width, int height, Range rx, Range ry, int resolution), function that draws all the functions in the collection in a GUI window using the given parameters for the GUI window and the range & resolution.
 
