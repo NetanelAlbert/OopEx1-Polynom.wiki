@@ -1,6 +1,6 @@
 Monoms class have some functions:
 
-definition of Monom: https://hu.wikipedia.org/wiki/Monom
+Definition of Monom: https://hu.wikipedia.org/wiki/Monom
 
 1.Add monoms with the same power(new one and exist one).
 
