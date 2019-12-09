@@ -1,5 +1,3 @@
-POLYNOM CLASS:
-
 The class have 1 field:
 
 TreeMap map - we used this data stracture for 2 reasons:
