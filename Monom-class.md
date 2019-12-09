@@ -1,4 +1,4 @@
-Monom - shape ax^b, where a real number and b is an integer(none negative).
+Monom - form ax^b, where a real number and b is an integer(none negative).
 
 Full definition of Monom: https://hu.wikipedia.org/wiki/Monom .
 
