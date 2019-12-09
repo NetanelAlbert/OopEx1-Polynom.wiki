@@ -1,5 +1,3 @@
-MONOM CLASS:
-
 Monoms class have some functions:
 
 1.Add monoms with the same power(new one and exist one).
