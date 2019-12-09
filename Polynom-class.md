@@ -1,5 +1,9 @@
 The class have 1 field:
 
+Polynom - shape list of monoms. (Monom class - https://github.com/NetanelAlbert/OopEx1-Polynom/wiki/Monom-class)
+
+Full definition of Polynom - https://de.wikipedia.org/wiki/Polynom .
+
 TreeMap map - we used this data stracture for 2 reasons:
 
 1.to add/get Monoms easely and quick by the Key-Value Method. we did it by use the power of the Monom as the key.
