@@ -1,6 +1,6 @@
 Monom - shape ax^b, where a real number and b is an integer(none negative).
 
-Definition of Monom: https://hu.wikipedia.org/wiki/Monom .
+Full definition of Monom: https://hu.wikipedia.org/wiki/Monom .
 
 Monoms class have some functions:
 
