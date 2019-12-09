@@ -1,7 +1,5 @@
 Function_GUI class extends ArrayList.
 
-ComplexFunction - shape of - Operation(function, function) when function is a Monom, Polynom or ComplexFunction.
-
 Function_GUI class have some functions:
 
 1.initFromFile - Init a new collection of functions from a file.
