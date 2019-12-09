@@ -1,4 +1,4 @@
-ComplexFunction - shape of - Operation(function, function) when function is a Monom, Polynom or ComplexFunction.
+ComplexFunction - form: Operation(function, function) when function is a Monom, Polynom or ComplexFunction.
 
 ComplexFunction class have 3 constructor:
 
