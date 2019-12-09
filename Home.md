@@ -1,6 +1,6 @@
 Our project represent a 4 main classes: Polynom, Monom, ComplexFunction and Function_GUI when each of them has functions that can be applied on them.
 
-Monom - form ax^b, where a real number and b is an integer(none negative).
+Monom - form ax^b, where a real number and b is an non negative integer.
 
 Polynom - form: list of monoms.
  
