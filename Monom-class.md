@@ -1,6 +1,8 @@
-Monoms class have some functions:
+Monom - shape ax^b, where a real number and b is an integer(none negative).
 
-Definition of Monom: https://hu.wikipedia.org/wiki/Monom
+Definition of Monom: https://hu.wikipedia.org/wiki/Monom .
+
+Monoms class have some functions:
 
 1.Add monoms with the same power(new one and exist one).
 
