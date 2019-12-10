@@ -36,8 +36,10 @@ The class have 3 constructor:
 
 3.String constractor- get string of monom and make it to new monom.
 
-We also have getteres and setters:
+We have getteres and setters:
 
 1.Power getter and setter.
 
 2.Coefficient getter and setter.
+
+We also have Unit test for Monom class.
