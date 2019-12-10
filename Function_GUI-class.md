@@ -1,7 +1,6 @@
 Function_GUI class extends ArrayList.
 
-GUI - Graphical User Interface - Full definition of GUI - https://en.wikipedia.org/wiki/Graphical_user_interface.
-
+GUI - Graphical User Interface - Full definition of GUI - [Wikipedia page]( https://en.wikipedia.org/wiki/Graphical_user_interface.)
 Function_GUI class have some functions:
 
 1.initFromFile - Init a new collection of functions from a file (each function in a row use toString()).
