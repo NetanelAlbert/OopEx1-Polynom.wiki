@@ -23,3 +23,5 @@ ComplexFunction class have some functions:
 6.equals - Check if two objects are partly equals (issue #2).
 
 7.to string - return a string of the ComplexFunction shape: "op(left, right)".
+
+We also have Unit test for Complex function class.
