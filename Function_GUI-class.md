@@ -11,3 +11,5 @@ Function_GUI class have some functions:
 3.drawFunctions - gets (int width, int height, Range rx, Range ry, int resolution), function that draws all the functions in the collection in a GUI window using the given parameters for the GUI window and the range & resolution.
 
 4.drawFunctions - gets String 'json_file', function that draws all the functions in the collection in a GUI window using the given JSON file.(used Gson library. definition of Gson - https://en.wikipedia.org/wiki/Gson).
+
+![2019-12-10 (2)](https://user-images.githubusercontent.com/57085913/70539366-45d18b80-1b6c-11ea-9379-37889bc809c5.png)
