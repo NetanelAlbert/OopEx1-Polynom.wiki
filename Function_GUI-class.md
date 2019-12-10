@@ -12,4 +12,6 @@ Function_GUI class have some functions:
 
 4.drawFunctions - gets String 'json_file', function that draws all the functions in the collection in a GUI window using the given JSON file.(used Gson library. definition of Gson - https://en.wikipedia.org/wiki/Gson).
 
+We also have Unit test for function GUI class.
+
 ![2019-12-10 (2)](https://user-images.githubusercontent.com/57085913/70539683-b9739880-1b6c-11ea-8943-70766740bc49.png)
