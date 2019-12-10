@@ -49,3 +49,5 @@ Polynom class have some functions:
 14.to string - return a string of the Polynom.
 
 15.initFromString that get String and return polynom.
+
+We also have Unit test for Polynom class.
