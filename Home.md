@@ -1,6 +1,6 @@
 Our project represent a 4 main classes: Polynom, Monom, ComplexFunction and Function_GUI when each of them has functions that can be applied on them.
 
-Monom - mathematical function represent by ax^b, where a real number and b is an non negative integer.
+Monom[Monom](https://github.com/NetanelAlbert/OopEx1-Polynom/wiki/Monom-class) - mathematical function represent by ax^b, where a real number and b is an non negative integer.
 
 Polynom - form: list of monoms.
  
