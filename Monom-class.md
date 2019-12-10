@@ -8,7 +8,7 @@ Monoms class have some functions:
 
 2.f(x) - Calculate specific x (double x).
 
-3.Derivative.
+3.Derivative of the monom.
 
 4.Multiply two monoms.
 
